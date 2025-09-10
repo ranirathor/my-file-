@@ -1,0 +1,9 @@
+.s1{
+  width: 100px;
+  height: 40px;
+  border: 1px solid palevioletred;
+  background-color: pink;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}

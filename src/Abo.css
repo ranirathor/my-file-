@@ -1,0 +1,9 @@
+.d2{
+    width: 100px;
+    height: 40px;
+    border: 1px solid green;
+    background-color: greenyellow;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
